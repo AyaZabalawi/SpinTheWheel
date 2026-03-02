@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spin the Wheel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎡 Spin the Wheel</h1>
+        <p class="subtitle">Enter your name and spin to get your unique color!</p>
+        
+        <div class="info-box">
+            <span id="colorCount">Loading...</span>
+        </div>
+
+        <div id="nameSection" class="section">
+            <input type="text" id="nameInput" placeholder="Enter your name" maxlength="50">
+            <button id="spinBtn" class="btn-primary">Spin the Wheel!</button>
+        </div>
+
+        <div id="wheelSection" class="section hidden">
+            <div class="wheel-container">
+                <div id="wheel" class="wheel"></div>
+                <div class="wheel-pointer">▼</div>
+            </div>
+        </div>
+
+        <div id="resultSection" class="section hidden">
+            <div class="result-card">
+                <h2>Your Color!</h2>
+                <div id="colorDisplay" class="color-display"></div>
+                <p id="colorCode" class="color-code"></p>
+                <p id="userName" class="user-name"></p>
+                <button id="resetBtn" class="btn-secondary">Try Another Name</button>
+            </div>
+        </div>
+
+        <div class="users-section">
+            <h3>Assigned Colors</h3>
+            <div id="usersList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
